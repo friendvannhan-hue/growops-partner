@@ -35,7 +35,7 @@ export function setupEdgeFade(el) {
 }
 
 if (typeof document !== 'undefined') {
-  const start = () => document.querySelectorAll('[data-rm-tabs], [data-service-filters]').forEach(setupEdgeFade);
+  const start = () => document.querySelectorAll('[data-rm-tabs]').forEach(setupEdgeFade);
   // Thanh tab Remarketing được dựng lại bằng JS; chờ một nhịp để nút đã vào chỗ.
   if (document.readyState === 'complete') requestAnimationFrame(start);
   else addEventListener('load', () => requestAnimationFrame(start), { once: true });
